@@ -19,6 +19,7 @@ jobs:
             ["ngtujvgsbymtxphwncuj"]="${{ secrets.SUPABASE_ANON_KEY_NGTUJVGSBYMTXPHWNCUJ }}"
             ["euuptkidjsquvhohvicv"]="${{ secrets.SUPABASE_ANON_KEY_EUUPTKIDJSQUVHOHVICV }}"
             ["ziikbioeavgapnjumpju"]="${{ secrets.SUPABASE_ANON_KEY_ZIIKBIOEAVGAPNJUMPJU }}"
+            ["hbbbksmjpdtbdwvxuuga"]="${{ secrets.SUPABASE_ANON_KEY_HBBBKSMJPDTBDWVXUUGA }}"
           )
 
           TABLE="keepalive"
